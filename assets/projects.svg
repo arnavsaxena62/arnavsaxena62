@@ -1,0 +1,56 @@
+<svg viewBox="0 0 1200 820" width="1200" height="820" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Projects">
+<style>
+  :root { --fg:#ffffff; --rule:#ffffff; }
+  text { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; fill: var(--fg); font-size: 18px; }
+  .lab { letter-spacing: 3px; }
+  .num { font-size: 56px; }
+  .title { font-size: 21px; font-weight: 700; }
+  .rise { opacity: 0; animation: rise .7s cubic-bezier(.2,.7,.2,1) forwards; }
+  @keyframes rise { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:translateY(0); } }
+  .a1{animation-delay:.15s} .a2{animation-delay:.35s} .a3{animation-delay:.55s} .a4{animation-delay:.75s} .a5{animation-delay:.95s}
+  @media (prefers-reduced-motion: reduce) { .rise { animation: none; opacity: 1; } }
+</style>
+<g class="rise a1">
+  <text class="num" x="140" y="70">02</text>
+  <text class="lab" x="225" y="62">PROJECTS</text>
+  <line x1="360" y1="58" x2="860" y2="58" stroke="var(--rule)" stroke-width="1" opacity="0.8"/>
+  <text class="lab" x="1060" y="62" text-anchor="end">~/02-projects</text>
+</g>
+<line x1="140" y1="150" x2="1060" y2="150" stroke="var(--rule)" stroke-width="1" opacity="0.8"/>
+<g class="rise a2">
+  <text class="title" x="140" y="230">HindSight</text>
+  <text x="1060" y="230" text-anchor="end">TYPESCRIPT &#183; PYTHON &#183; VITE</text>
+  <text x="140" y="264">Backtest strategies in Python, inspect in Vite</text>
+</g>
+<g class="rise a2">
+  <line x1="140" y1="290" x2="1060" y2="290" stroke="var(--rule)" stroke-width="1" opacity="0.25"/>
+  <text class="title" x="140" y="330">PromptOps</text>
+  <text x="1060" y="330" text-anchor="end">REACT &#183; FASTAPI &#183; OPENROUTER</text>
+  <text x="140" y="364">Test and compare prompts across LLMs</text>
+</g>
+<g class="rise a3">
+  <line x1="140" y1="390" x2="1060" y2="390" stroke="var(--rule)" stroke-width="1" opacity="0.25"/>
+  <text class="title" x="140" y="430">syntara</text>
+  <text x="1060" y="430" text-anchor="end">NEXT.JS &#183; FASTAPI &#183; CLERK</text>
+  <text x="140" y="464">Generated interview questions, AI-graded</text>
+</g>
+<g class="rise a3">
+  <line x1="140" y1="490" x2="1060" y2="490" stroke="var(--rule)" stroke-width="1" opacity="0.25"/>
+  <text class="title" x="140" y="530">commitcast</text>
+  <text x="1060" y="530" text-anchor="end">PYTHON &#183; LLM &#183; TELEGRAM</text>
+  <text x="140" y="564">GitHub activity into build-in-public tweets</text>
+</g>
+<g class="rise a4">
+  <line x1="140" y1="590" x2="1060" y2="590" stroke="var(--rule)" stroke-width="1" opacity="0.25"/>
+  <text class="title" x="140" y="630">langanalyzer</text>
+  <text x="1060" y="630" text-anchor="end">PYTHON &#183; CLI</text>
+  <text x="140" y="664">GitHub-style language stats for any folder</text>
+</g>
+<g class="rise a4">
+  <line x1="140" y1="690" x2="1060" y2="690" stroke="var(--rule)" stroke-width="1" opacity="0.25"/>
+  <text class="title" x="140" y="730">pollution-tracker</text>
+  <text x="1060" y="730" text-anchor="end">PYTHON &#183; CDS &#183; SIMULATION</text>
+  <text x="140" y="764">Trace pollution sources with wind backtracking</text>
+  <line x1="140" y1="790" x2="1060" y2="790" stroke="var(--rule)" stroke-width="1" opacity="0.25"/>
+</g>
+</svg>

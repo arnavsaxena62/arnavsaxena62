@@ -1,0 +1,30 @@
+<svg viewBox="0 0 1200 390" width="1200" height="390" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="About Arnav Saxena">
+<style>
+  :root { --fg:#ffffff; --rule:#ffffff; }
+  text { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; fill: var(--fg); font-size: 18px; }
+  .lab { letter-spacing: 3px; }
+  .num { font-size: 56px; }
+  .rise { opacity: 0; animation: rise .7s cubic-bezier(.2,.7,.2,1) forwards; }
+  @keyframes rise { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:translateY(0); } }
+  .a1{animation-delay:.15s} .a2{animation-delay:.35s} .a3{animation-delay:.55s} .a4{animation-delay:.75s} .a5{animation-delay:.95s}
+  @media (prefers-reduced-motion: reduce) { .rise { animation: none; opacity: 1; } }
+</style>
+<g class="rise a1">
+  <text class="num" x="140" y="70">01</text>
+  <text class="lab" x="225" y="62">WHOAMI</text>
+  <line x1="350" y1="58" x2="880" y2="58" stroke="var(--rule)" stroke-width="1" opacity="0.8"/>
+  <text class="lab" x="1060" y="62" text-anchor="end">~/01-whoami</text>
+</g>
+<line x1="140" y1="150" x2="1060" y2="150" stroke="var(--rule)" stroke-width="1" opacity="0.8"/>
+<g class="rise a2">
+  <text x="140" y="200">CS / AIML student at JIIT, building things on the internet.</text>
+  <text x="140" y="236">Into Python, TypeScript, and the space between data and decisions.</text>
+  <text x="140" y="272">I like tools that are small, sharp, and actually get used.</text>
+</g>
+<line x1="140" y1="310" x2="1060" y2="310" stroke="var(--rule)" stroke-width="1" opacity="0.25"/>
+<g class="rise a3">
+  <text class="lab" x="140" y="350">FOCUS</text>
+  <text x="300" y="350">LLMs, backtesting systems, dev infra</text>
+  <text class="lab" x="1060" y="350" text-anchor="end">~/ARNAVSAXENA62</text>
+</g>
+</svg>

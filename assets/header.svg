@@ -1,0 +1,30 @@
+<svg viewBox="0 0 1200 560" width="1200" height="560" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Arnav Saxena - CS / AIML at JIIT">
+<style>
+  :root { --fg:#ffffff; --rule:#ffffff; }
+  text { font-family: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; fill: var(--fg); font-size: 18px; }
+  .lab { letter-spacing: 3px; }
+  .name { font-size: 120px; }
+  .rise { opacity: 0; animation: rise .7s cubic-bezier(.2,.7,.2,1) forwards; }
+  @keyframes rise { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:translateY(0); } }
+  .a1{animation-delay:.15s} .a2{animation-delay:.35s} .a3{animation-delay:.55s} .a4{animation-delay:.75s} .a5{animation-delay:.95s}
+  @media (prefers-reduced-motion: reduce) { .rise { animation: none; opacity: 1; } }
+</style>
+<g class="rise a1">
+  <text class="lab" x="140" y="70">PORTFOLIO &#183; INDEX N&#186; 001</text>
+  <text class="lab" x="1060" y="70" text-anchor="end">INDIA</text>
+  <line x1="140" y1="100" x2="1060" y2="100" stroke="var(--rule)" stroke-width="1" opacity="0.8"/>
+</g>
+<g class="rise a2">
+  <text class="name" x="140" y="290">Arnav Saxena</text>
+</g>
+<g class="rise a3">
+  <text x="140" y="350">CS / AIML @ JIIT</text>
+  <text x="140" y="410">focus &#9656;   python &#183; typescript &#183; llm tooling &#183; backtesting systems</text>
+  <text x="140" y="442">building tools that turn messy data into something useful</text>
+</g>
+<g class="rise a4">
+  <line x1="140" y1="490" x2="1060" y2="490" stroke="var(--rule)" stroke-width="1" opacity="0.8"/>
+  <text class="lab" x="140" y="525">PYTHON &#183; TYPESCRIPT &#183; LLMS &#183; DEV INFRA</text>
+  <text class="lab" x="1060" y="525" text-anchor="end">JIIT &#183; CS / AIML</text>
+</g>
+</svg>
